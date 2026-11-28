@@ -1,0 +1,180 @@
+.why-tanura {
+  position: relative;
+  background: #f8f1e8;
+  padding: 105px 7%;
+  overflow: hidden;
+}
+
+/* Decorative bakery images */
+
+.why-decor {
+  position: absolute;
+  width: 290px;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 50%;
+  opacity: 0.07;
+  pointer-events: none;
+  filter: grayscale(30%);
+}
+
+.why-decor-left {
+  left: -100px;
+  top: 40px;
+}
+
+.why-decor-right {
+  right: -100px;
+  bottom: -70px;
+}
+
+/* Container */
+
+.why-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+
+.why-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 55px;
+}
+
+.why-eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a56849;
+  font-weight: 600;
+}
+
+.why-header h2 {
+  font-size: 48px;
+  font-weight: 400;
+  color: #754632;
+  margin: 15px 0;
+  font-family: Georgia, serif;
+}
+
+.why-header h2 span {
+  font-style: italic;
+}
+
+.why-header p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #8b7262;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* Feature cards */
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.why-card {
+  position: relative;
+  min-height: 235px;
+  padding: 32px 25px;
+  background: rgba(255, 253, 249, 0.65);
+  border: 1px solid rgba(117, 70, 50, 0.12);
+  transition: transform 0.35s ease, background 0.35s ease,
+    box-shadow 0.35s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.why-card:hover {
+  transform: translateY(-7px);
+  background: #fffdf9;
+  box-shadow: 0 15px 35px rgba(117, 70, 50, 0.07);
+}
+
+.why-number {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-style: italic;
+  color: #c5a58f;
+}
+
+.why-card-content h3 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+  color: #754632;
+  margin-bottom: 12px;
+}
+
+.why-card-content p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #8b7262;
+}
+
+.why-card-line {
+  position: absolute;
+  bottom: 0;
+  left: 25px;
+  width: 35px;
+  height: 2px;
+  background: #a56849;
+  transition: width 0.35s ease;
+}
+
+.why-card:hover .why-card-line {
+  width: calc(100% - 50px);
+}
+
+/* Responsive */
+
+@media (max-width: 1024px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .why-tanura {
+    padding: 75px 6%;
+  }
+
+  .why-header h2 {
+    font-size: 38px;
+  }
+
+  .why-header p {
+    font-size: 13px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .why-card {
+    min-height: 200px;
+    padding: 26px 22px;
+  }
+
+  .why-number {
+    font-size: 30px;
+  }
+
+  .why-card-content h3 {
+    font-size: 18px;
+  }
+
+  .why-decor {
+    width: 190px;
+    height: 190px;
+  }
+}

@@ -1,0 +1,562 @@
+/* =================================
+   CUSTOM CAKE SHOWCASE
+================================= */
+
+.custom-cake-section {
+  background: #f5eee6;
+  padding: 100px 7%;
+  overflow: hidden;
+}
+
+.custom-cake-container {
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 85px;
+}
+
+/* =================================
+   LEFT VISUAL
+================================= */
+
+.custom-cake-visual {
+  position: relative;
+  max-width: 550px;
+  width: 100%;
+}
+
+.custom-cake-image-frame {
+  width: 100%;
+  height: 540px;
+  overflow: hidden;
+  border-radius: 180px 180px 20px 20px;
+  position: relative;
+  background: #e8d9ca;
+}
+
+.custom-cake-main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.custom-cake-image-frame:hover .custom-cake-main-image {
+  transform: scale(1.04);
+}
+
+/* Floating label */
+
+.custom-cake-image-decoration {
+  position: absolute;
+  bottom: 35px;
+  right: -35px;
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  background: #fffdf8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #80563e;
+  transform: rotate(9deg);
+  box-shadow: 0 10px 35px rgba(63, 40, 25, 0.12);
+  z-index: 2;
+}
+
+.custom-cake-image-decoration span:first-child {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-style: italic;
+}
+
+.custom-cake-image-decoration span:last-child {
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Decorative star */
+
+.custom-cake-small-decoration {
+  position: absolute;
+  top: 30px;
+  right: -25px;
+  font-size: 45px;
+  color: #a56849;
+  animation: customCakeFloat 4s ease-in-out infinite;
+}
+
+@keyframes customCakeFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(15deg);
+  }
+}
+
+/* =================================
+   RIGHT CONTENT
+================================= */
+
+.custom-cake-content {
+  max-width: 550px;
+}
+
+.custom-cake-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #a2765c;
+}
+
+.custom-cake-content h2 {
+  font-size: clamp(42px, 4.3vw, 65px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  color: #39251c;
+  margin: 20px 0;
+}
+
+.custom-cake-content h2 span {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  color: #a56849;
+}
+
+.custom-cake-content > p {
+  color: #786657;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 470px;
+  margin-bottom: 30px;
+}
+
+/* Highlights */
+
+.custom-cake-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.custom-highlight {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.custom-highlight-icon {
+  width: 48px;
+  height: 48px;
+  border: 1px solid #d8c5b5;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: #a56849;
+  flex-shrink: 0;
+}
+
+.custom-highlight h4 {
+  font-size: 14px;
+  color: #39251c;
+  margin: 0 0 5px;
+}
+
+.custom-highlight p {
+  font-size: 12px;
+  color: #8a7767;
+  margin: 0;
+}
+
+/* CTA */
+
+.custom-cake-cta {
+  background: #754632;
+  color: #fffaf4;
+  border: 1px solid #754632;
+  padding: 17px 28px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.custom-cake-cta span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.custom-cake-cta:hover {
+  background: #543323;
+  transform: translateY(-3px);
+}
+
+.custom-cake-cta:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* Note */
+
+.custom-cake-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: #927562;
+}
+
+.custom-cake-note span {
+  width: 25px;
+  height: 1px;
+  background: #b18a70;
+}
+
+/* =================================
+   MODAL
+================================= */
+
+.custom-cake-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(33, 23, 17, 0.6);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+.custom-cake-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fffdf9;
+  padding: 40px;
+  border-radius: 22px;
+  position: relative;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+.custom-cake-modal-close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #eaded2;
+  border-radius: 50%;
+  background: transparent;
+  color: #754632;
+  font-size: 25px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+.custom-cake-modal-close:hover {
+  background: #f5eee6;
+}
+
+/* Modal header */
+
+.custom-cake-modal-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.custom-cake-modal-header > span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #a2765c;
+  font-weight: 600;
+}
+
+.custom-cake-modal-header h2 {
+  font-size: 36px;
+  color: #39251c;
+  margin: 12px 0;
+}
+
+.custom-cake-modal-header h2 em {
+  color: #a56849;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.custom-cake-modal-header p {
+  color: #8a7767;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Form */
+
+.custom-cake-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.custom-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.custom-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.custom-form-field label {
+  font-size: 12px;
+  color: #654737;
+  font-weight: 600;
+}
+
+.custom-form-field input,
+.custom-form-field select,
+.custom-form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #e8ddd2;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 13px;
+  font-family: inherit;
+  color: #39251c;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.custom-form-field input:focus,
+.custom-form-field select:focus,
+.custom-form-field textarea:focus {
+  border-color: #a56849;
+}
+
+.custom-form-field textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.custom-form-field input::placeholder,
+.custom-form-field textarea::placeholder {
+  color: #b1a194;
+}
+
+/* Submit button */
+
+.custom-cake-form-submit {
+  width: 100%;
+  padding: 16px;
+  border-radius: 50px;
+  background: #754632;
+  border: 1px solid #754632;
+  color: #fffaf4;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-cake-form-submit:hover {
+  background: #543323;
+}
+
+.custom-cake-form-submit span {
+  font-size: 18px;
+}
+
+.custom-cake-form-disclaimer {
+  text-align: center;
+  font-size: 11px;
+  color: #a18c7b;
+  margin: 0;
+}
+
+/* Success state */
+
+.custom-cake-success {
+  text-align: center;
+  padding: 50px 10px 30px;
+}
+
+.custom-cake-success-icon {
+  font-size: 45px;
+  color: #a56849;
+}
+
+.custom-cake-success h2 {
+  color: #39251c;
+  font-size: 32px;
+  margin: 20px 0 15px;
+}
+
+.custom-cake-success h2 em {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #a56849;
+  font-weight: 400;
+}
+
+.custom-cake-success p {
+  color: #8a7767;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.custom-cake-success button {
+  margin-top: 25px;
+  background: #754632;
+  border: 1px solid #754632;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 1000px) {
+  .custom-cake-container {
+    gap: 45px;
+  }
+
+  .custom-cake-image-frame {
+    height: 450px;
+  }
+
+  .custom-cake-content h2 {
+    font-size: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .custom-cake-section {
+    padding: 75px 5%;
+  }
+
+  .custom-cake-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .custom-cake-visual {
+    max-width: 480px;
+    margin: auto;
+  }
+
+  .custom-cake-image-frame {
+    height: 450px;
+    border-radius: 150px 150px 15px 15px;
+  }
+
+  .custom-cake-image-decoration {
+    width: 105px;
+    height: 105px;
+    right: -15px;
+  }
+
+  .custom-cake-content {
+    max-width: 100%;
+  }
+
+  .custom-cake-content h2 {
+    font-size: 55px;
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-cake-section {
+    padding: 60px 5%;
+  }
+
+  .custom-cake-image-frame {
+    height: 360px;
+    border-radius: 120px 120px 12px 12px;
+  }
+
+  .custom-cake-image-decoration {
+    width: 90px;
+    height: 90px;
+    right: -8px;
+    bottom: 20px;
+  }
+
+  .custom-cake-image-decoration span:first-child {
+    font-size: 15px;
+  }
+
+  .custom-cake-image-decoration span:last-child {
+    font-size: 11px;
+  }
+
+  .custom-cake-small-decoration {
+    font-size: 32px;
+    right: -10px;
+  }
+
+  .custom-cake-content h2 {
+    font-size: 43px;
+    letter-spacing: -1px;
+  }
+
+  .custom-cake-content > p {
+    font-size: 14px;
+  }
+
+  .custom-cake-cta {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px 20px;
+  }
+
+  .custom-cake-modal {
+    padding: 30px 20px;
+    border-radius: 18px;
+  }
+
+  .custom-cake-modal-header h2 {
+    font-size: 30px;
+  }
+
+  .custom-form-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
